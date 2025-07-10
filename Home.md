@@ -1,1 +1,1 @@
-Welcome to the seismic_hazard_analysis wiki!
+Welcome to the wiki!
